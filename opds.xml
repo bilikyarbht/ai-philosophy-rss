@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:ai-philosophy-rss:opds</id>
   <title>AI Philosophy - Full Papers</title>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <link rel="self" href="https://bilikyarbht.github.io/ai-philosophy-rss/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
+<id>urn:doi:10.1073/pnas.2405460121</id>
+<title>Evaluating Large Language Models in Theory of Mind Tasks (2024)</title>
+<author><name>Michal Kosinski</name></author>
+<updated>2026-11-29T00:00:00Z</updated>
+<summary>PNAS 121(45), e2405460121. Published PDF, 11 pages; CC BY-NC-ND 4.0.</summary>
+<link rel="http://opds-spec.org/acquisition/open-access" type="application/pdf" href="https://arxiv.org/pdf/2302.02083"/>
+<link rel="alternate" type="text/html" href="https://doi.org/10.1073/pnas.2405460121"/>
+</entry>
+<entry>
 <id>urn:doi:10.1073/pnas.2215907120</id>
 <title>The Debate Over Understanding in AI’s Large Language Models (2023)</title>
 <author><name>Melanie Mitchell</name></author><author><name>David C. Krakauer</name></author>
