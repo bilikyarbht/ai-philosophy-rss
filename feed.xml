@@ -5,7 +5,17 @@
 <link>https://bilikyarbht.github.io/ai-philosophy-rss/test.xml</link>
 <description>Daily AI philosophy papers for KOReader.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+<title>Evaluating Large Language Models in Theory of Mind Tasks (2024)</title>
+<link>https://doi.org/10.1073/pnas.2405460121</link>
+<author>Michal Kosinski</author>
+<guid isPermaLink="false">urn:doi:10.1073/pnas.2405460121</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+<category>C</category>
+<description>Reading guide only; complete published PDF through OPDS.</description>
+<content:encoded>&lt;p&gt;Michal Kosinski (2024). Evaluating large language models in theory of mind tasks. PNAS 121(45), e2405460121.&lt;/p&gt;&lt;h2&gt;Reading guide (not full text)&lt;/h2&gt;&lt;p&gt;The study uses controlled false-belief tasks to examine whether language models track others' beliefs. It provides an empirical case for examining the philosophical gap between task performance and attribution of mental capacities.&lt;/p&gt;&lt;h2&gt;Reading question&lt;/h2&gt;&lt;p&gt;What additional evidence would distinguish tracking another agent's beliefs from learning regularities in descriptions of beliefs?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/pdf/2302.02083&quot;&gt;Complete published PDF, 11 pages&lt;/a&gt;. CC BY-NC-ND 4.0; original PDF available through OPDS.&lt;/p&gt;</content:encoded>
+</item>
 <item>
 <title>The Debate Over Understanding in AI’s Large Language Models (2023)</title>
 <link>https://doi.org/10.1073/pnas.2215907120</link>
