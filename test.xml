@@ -5,7 +5,10 @@
 <link>https://bilikyarbht.github.io/ai-philosophy-rss/test.xml</link>
 <description>Daily AI philosophy papers for KOReader.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+<title>Talking about Large Language Models (2024)</title><link>https://doi.org/10.1145/3624724</link><author>Murray Shanahan</author><guid isPermaLink="false">urn:doi:10.1145/3624724</guid><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><category>B</category><description>Reading guide only; complete author manuscript via OPDS.</description><content:encoded>&lt;p&gt;Murray Shanahan (2024). Communications of the ACM 67(2), 68–79. DOI: 10.1145/3624724&lt;/p&gt;&lt;h2&gt;Reading guide (not full text)&lt;/h2&gt;&lt;p&gt;Shanahan distinguishes the base language model from the system in which it is embedded and examines the use of intentional vocabulary. This develops the earlier debate about understanding through a methodological analysis of anthropomorphism.&lt;/p&gt;&lt;h2&gt;Reading question&lt;/h2&gt;&lt;p&gt;Can differences in underlying mechanisms alone justify different uses of intentional vocabulary for humans and language models?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/pdf/2212.03551&quot;&gt;Complete author manuscript (13 pages)&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
 <item>
 <title>Deep Learning Opacity in Scientific Discovery (2023)</title>
 <link>https://doi.org/10.1017/psa.2023.8</link>
