@@ -5,7 +5,17 @@
 <link>https://bilikyarbht.github.io/ai-philosophy-rss/test.xml</link>
 <description>Daily AI philosophy papers for KOReader.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+<title>Deep Learning Opacity in Scientific Discovery (2023)</title>
+<link>https://doi.org/10.1017/psa.2023.8</link>
+<author>Eamon Duede</author>
+<guid isPermaLink="false">urn:doi:10.1017/psa.2023.8</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<category>B</category>
+<description>Reading guide only; complete author manuscript through OPDS.</description>
+<content:encoded>&lt;p&gt;Eamon Duede (2023). Philosophy of Science 90(5), 1089–1099. DOI: 10.1017/psa.2023.8.&lt;/p&gt;&lt;h2&gt;Reading guide (not full text)&lt;/h2&gt;&lt;p&gt;Duede distinguishes the role of opaque models in generating promising hypotheses from the role of evidence in justifying scientific claims. This develops the earlier discussion of scientific understanding by situating AI within the wider research process.&lt;/p&gt;&lt;h2&gt;Reading question&lt;/h2&gt;&lt;p&gt;When an opaque model guides hypothesis selection, what epistemic contribution does it make beyond increasing search efficiency?&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://arxiv.org/pdf/2206.00520&quot;&gt;Complete author manuscript (15 pages)&lt;/a&gt;. Published version is CC BY 4.0; RSS contains a guide only.&lt;/p&gt;</content:encoded>
+</item>
 <item>
 <title>Evaluating Large Language Models in Theory of Mind Tasks (2024)</title>
 <link>https://doi.org/10.1073/pnas.2405460121</link>
