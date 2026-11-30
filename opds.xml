@@ -2,9 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:ai-philosophy-rss:opds</id>
   <title>AI Philosophy - Full Papers</title>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <link rel="self" href="https://bilikyarbht.github.io/ai-philosophy-rss/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
+<id>urn:doi:10.1017/psa.2023.8</id>
+<title>Deep Learning Opacity in Scientific Discovery (2023)</title>
+<author><name>Eamon Duede</name></author>
+<updated>2026-11-30T00:00:00Z</updated>
+<summary>Eamon Duede (2023). Philosophy of Science 90(5), 1089–1099. DOI: 10.1017/psa.2023.8. Complete author manuscript, 15 pages.</summary>
+<link rel="http://opds-spec.org/acquisition/open-access" type="application/pdf" href="https://arxiv.org/pdf/2206.00520"/>
+<link rel="alternate" type="text/html" href="https://doi.org/10.1017/psa.2023.8"/>
+</entry>
+<entry>
 <id>urn:doi:10.1073/pnas.2405460121</id>
 <title>Evaluating Large Language Models in Theory of Mind Tasks (2024)</title>
 <author><name>Michal Kosinski</name></author>
