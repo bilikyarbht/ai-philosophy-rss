@@ -2,9 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:ai-philosophy-rss:opds</id>
   <title>AI Philosophy - Full Papers</title>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <link rel="self" href="https://bilikyarbht.github.io/ai-philosophy-rss/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
-  <entry><id>urn:doi:10.1145/3624724</id><title>Talking about Large Language Models (2024)</title><author><name>Murray Shanahan</name></author><updated>2026-12-01T00:00:00Z</updated><summary>Murray Shanahan (2024). Communications of the ACM 67(2), 68–79. DOI: 10.1145/3624724 Complete author manuscript, 13 pages.</summary><link rel="http://opds-spec.org/acquisition/open-access" type="application/pdf" href="https://arxiv.org/pdf/2212.03551"/><link rel="alternate" type="text/html" href="https://doi.org/10.1145/3624724"/></entry>
+  <entry><id>urn:doi:10.1162/coli_a_00522</id><title>Do Language Models’ Words Refer? (2024)</title><author><name>Matthew Mandelkern</name></author><author><name>Tal Linzen</name></author><updated>2026-12-02T00:00:00Z</updated><summary>Matthew Mandelkern and Tal Linzen (2024). Computational Linguistics 50(3), 1191–1200. DOI: 10.1162/coli_a_00522. Complete published PDF, 10 pages; CC BY-NC-ND 4.0.</summary><link rel="http://opds-spec.org/acquisition/open-access" type="application/pdf" href="https://aclanthology.org/2024.cl-3.12.pdf"/><link rel="alternate" type="text/html" href="https://aclanthology.org/2024.cl-3.12/"/></entry>
+<entry><id>urn:doi:10.1145/3624724</id><title>Talking about Large Language Models (2024)</title><author><name>Murray Shanahan</name></author><updated>2026-12-01T00:00:00Z</updated><summary>Murray Shanahan (2024). Communications of the ACM 67(2), 68–79. DOI: 10.1145/3624724 Complete author manuscript, 13 pages.</summary><link rel="http://opds-spec.org/acquisition/open-access" type="application/pdf" href="https://arxiv.org/pdf/2212.03551"/><link rel="alternate" type="text/html" href="https://doi.org/10.1145/3624724"/></entry>
 <entry>
 <id>urn:doi:10.1017/psa.2023.8</id>
 <title>Deep Learning Opacity in Scientific Discovery (2023)</title>
